@@ -188,6 +188,7 @@
   <p>I'm based in San Mateo, California, and work with teams anywhere.</p>
   <div class="ctas">
     <a class="btn" href="mailto:hello@gctechnologyconsulting.com">hello@gctechnologyconsulting.com</a>
+    <button class="btn alt" type="button" id="copy-email" data-email="hello@gctechnologyconsulting.com">Copy email</button>
     <a class="btn alt" href="https://www.linkedin.com/in/georgemchen/" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn alt" href="https://github.com/gchen19" target="_blank" rel="noopener">GitHub</a>
   </div>
@@ -196,5 +197,15 @@
 
 <!-- ============ FOOTER ============ -->
 <footer><div class="wrap"><span>© 2026 GC Technology Consulting LLC</span><span>San Mateo, CA</span></div></footer>
+<!-- Copy-email button: copies the address for visitors with no mail app set up. -->
+<script>
+  document.getElementById('copy-email').addEventListener('click', function () {
+    var b = this, email = b.dataset.email;
+    function done(ok) { b.textContent = ok ? 'Copied' : email; setTimeout(function () { b.textContent = 'Copy email'; }, 2000); }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(false); });
+    } else { done(false); }
+  });
+</script>
 </body>
 </html>
