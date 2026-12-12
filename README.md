@@ -11,6 +11,7 @@ https://www.gctechnologyconsulting.com. It is plain HTML and CSS, with no build 
 | `styles.css` | The look. Colours are set once at the top (light mode, then dark mode). |
 | `assets/` | Images (the AnkusDrive icon, light and dark versions). |
 | `CNAME` | The custom domain. Leave it alone. |
+| `sitemap.xml`, `robots.txt` | Tell search engines what to index. |
 
 ## Editing
 
@@ -34,3 +35,10 @@ https://www.gctechnologyconsulting.com. It is plain HTML and CSS, with no build 
    ```
 
 For a quick text fix without cloning, open the repo on github.com and press `.` to edit it in the browser version of VS Code, then commit from there.
+
+## Search engines
+
+- The page title, description and link-preview tags are at the top of `index.html`, in `<head>`.
+- Just below them, a `application/ld+json` block tells Google who you are (name, role, LinkedIn, GitHub) and what the business does. If you change your role or location in the page text, change it there too.
+- After a big content change, update the `<lastmod>` date in `sitemap.xml` so search engines look again.
+- Google Search Console and Bing Webmaster Tools show whether the site is indexed and what people searched to find it.
