@@ -57,6 +57,8 @@ h2{font-family:var(--head);font-weight:400;font-size:clamp(28px,4vw,38px);line-h
 .co{font-family:var(--head);font-weight:600;font-size:21px;line-height:1.25}
 .co a{text-decoration:none}
 .co a:hover{color:var(--acc)}
+.co-note{font-family:var(--body);font-weight:400;font-size:15px;color:var(--mute)}
+.co .co-note a{color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .role{color:var(--mute);font-size:14.5px;margin-top:2px}
 .job p,.job li{color:var(--mute);font-size:15.5px}
 .job p{margin-top:10px}
