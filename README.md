@@ -33,6 +33,7 @@ https://www.gctechnologyconsulting.com. It is plain HTML and CSS, with no build 
    git commit -m "Describe the change"
    git push
    ```
+   If the site hasn't changed after a few minutes, open the repo's **Actions** tab. A "pages build and deployment" run that is stuck or failed can be re-run from its page (**Re-run all jobs**).
 
 For a quick text fix without cloning, open the repo on github.com and press `.` to edit it in the browser version of VS Code, then commit from there.
 
